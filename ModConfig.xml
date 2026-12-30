@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModConfig>
+  <Assembly File="%ModDir%/bin/Client/SkillsUnbound.dll" Target="Client" IsScript="false" />
+  <Assembly File="%ModDir%/bin/Server/SkillsUnbound.dll" Target="Server" IsScript="false" />
+  <Config File="%ModDir%/Config/SettingsShared.xml" Target="Any" />
+</ModConfig>

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Settings>
+    <Setting Name="EnableSkillUncap" Type="bool" Value="true" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="MaximumSkillLevel" Type="int" Value="0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="GlobalMultiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="Above100Multiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="DiminishingReturns" Type="bool" Value="true" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="HelmMultiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="MechanicalMultiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="ElectricalMultiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="MedicalMultiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="WeaponsMultiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="FarmingMultiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="HospitalityMultiplier" Type="string" Value="1.0" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="DiagnosticLogging" Type="bool" Value="false" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+    <Setting Name="OutpostStockLimit" Type="int" Value="100" ShowInMenus="true" AllowChangesWhileExecuting="true" NetSync="None" />
+  </Settings>
+</Configuration>

@@ -1,0 +1,16 @@
+{
+  "EnableSkillUncap": true,
+  "OutpostStockLimit": 100,
+  "MaximumSkillLevel": 0,
+  "GlobalMultiplier": 1,
+  "Above100Multiplier": 1,
+  "DiminishingReturns": true,
+  "HelmMultiplier": 1,
+  "MechanicalMultiplier": 1,
+  "ElectricalMultiplier": 1,
+  "MedicalMultiplier": 1,
+  "WeaponsMultiplier": 1,
+  "FarmingMultiplier": 1,
+  "HospitalityMultiplier": 1,
+  "DiagnosticLogging": false
+}

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" translatedname="English">
+  <Skills_x0020_Unbound.EnableSkillUncap.DisplayName>01 · Enable skill uncapping</Skills_x0020_Unbound.EnableSkillUncap.DisplayName>
+  <Skills_x0020_Unbound.EnableSkillUncap.Tooltip>Off restores normal and talent caps, including when Quality Unbound is loaded. XP options still apply.</Skills_x0020_Unbound.EnableSkillUncap.Tooltip>
+  <Skills_x0020_Unbound.EnableSkillUncap.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.EnableSkillUncap.DisplayCategory>
+  <Skills_x0020_Unbound.MaximumSkillLevel.DisplayName>02 · Maximum skill level (0 = unlimited)</Skills_x0020_Unbound.MaximumSkillLevel.DisplayName>
+  <Skills_x0020_Unbound.MaximumSkillLevel.Tooltip>Use a whole number. Only applies with uncapping on. Lowering the limit preserves levels already earned.</Skills_x0020_Unbound.MaximumSkillLevel.Tooltip>
+  <Skills_x0020_Unbound.MaximumSkillLevel.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.MaximumSkillLevel.DisplayCategory>
+  <Skills_x0020_Unbound.GlobalMultiplier.DisplayName>03 · Global XP multiplier</Skills_x0020_Unbound.GlobalMultiplier.DisplayName>
+  <Skills_x0020_Unbound.GlobalMultiplier.Tooltip>Scales natural XP for every skill. Use 0 to stop XP, 0.25 for a quarter or 1.5 for 50% more.</Skills_x0020_Unbound.GlobalMultiplier.Tooltip>
+  <Skills_x0020_Unbound.GlobalMultiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.GlobalMultiplier.DisplayCategory>
+  <Skills_x0020_Unbound.Above100Multiplier.DisplayName>04 · Additional XP multiplier above 100</Skills_x0020_Unbound.Above100Multiplier.DisplayName>
+  <Skills_x0020_Unbound.Above100Multiplier.Tooltip>Also scales natural awards that start at level 100 or higher.</Skills_x0020_Unbound.Above100Multiplier.Tooltip>
+  <Skills_x0020_Unbound.Above100Multiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.Above100Multiplier.DisplayCategory>
+  <Skills_x0020_Unbound.DiminishingReturns.DisplayName>05 · Vanilla diminishing returns</Skills_x0020_Unbound.DiminishingReturns.DisplayName>
+  <Skills_x0020_Unbound.DiminishingReturns.Tooltip>Off removes the skill divisor. The native per-award limit still applies before multipliers.</Skills_x0020_Unbound.DiminishingReturns.Tooltip>
+  <Skills_x0020_Unbound.DiminishingReturns.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.DiminishingReturns.DisplayCategory>
+  <Skills_x0020_Unbound.HelmMultiplier.DisplayName>06 · Helm XP multiplier</Skills_x0020_Unbound.HelmMultiplier.DisplayName>
+  <Skills_x0020_Unbound.HelmMultiplier.Tooltip>Multiplies helm XP alongside the global and above-100 rates. Decimal examples include 0.01 and 1.5.</Skills_x0020_Unbound.HelmMultiplier.Tooltip>
+  <Skills_x0020_Unbound.HelmMultiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.HelmMultiplier.DisplayCategory>
+  <Skills_x0020_Unbound.MechanicalMultiplier.DisplayName>07 · Mechanical XP multiplier</Skills_x0020_Unbound.MechanicalMultiplier.DisplayName>
+  <Skills_x0020_Unbound.MechanicalMultiplier.Tooltip>Multiplies mechanical XP alongside the global and above-100 rates. Decimal examples include 0.01 and 1.5.</Skills_x0020_Unbound.MechanicalMultiplier.Tooltip>
+  <Skills_x0020_Unbound.MechanicalMultiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.MechanicalMultiplier.DisplayCategory>
+  <Skills_x0020_Unbound.ElectricalMultiplier.DisplayName>08 · Electrical XP multiplier</Skills_x0020_Unbound.ElectricalMultiplier.DisplayName>
+  <Skills_x0020_Unbound.ElectricalMultiplier.Tooltip>Multiplies electrical XP alongside the global and above-100 rates. Decimal examples include 0.01 and 1.5.</Skills_x0020_Unbound.ElectricalMultiplier.Tooltip>
+  <Skills_x0020_Unbound.ElectricalMultiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.ElectricalMultiplier.DisplayCategory>
+  <Skills_x0020_Unbound.MedicalMultiplier.DisplayName>09 · Medical XP multiplier</Skills_x0020_Unbound.MedicalMultiplier.DisplayName>
+  <Skills_x0020_Unbound.MedicalMultiplier.Tooltip>Multiplies medical XP alongside the global and above-100 rates. Decimal examples include 0.01 and 1.5.</Skills_x0020_Unbound.MedicalMultiplier.Tooltip>
+  <Skills_x0020_Unbound.MedicalMultiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.MedicalMultiplier.DisplayCategory>
+  <Skills_x0020_Unbound.WeaponsMultiplier.DisplayName>10 · Weapons XP multiplier</Skills_x0020_Unbound.WeaponsMultiplier.DisplayName>
+  <Skills_x0020_Unbound.WeaponsMultiplier.Tooltip>Multiplies weapons XP alongside the global and above-100 rates. Decimal examples include 0.01 and 1.5.</Skills_x0020_Unbound.WeaponsMultiplier.Tooltip>
+  <Skills_x0020_Unbound.WeaponsMultiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.WeaponsMultiplier.DisplayCategory>
+  <Skills_x0020_Unbound.FarmingMultiplier.DisplayName>11 · Farming XP multiplier (Home &amp; Harbor)</Skills_x0020_Unbound.FarmingMultiplier.DisplayName>
+  <Skills_x0020_Unbound.FarmingMultiplier.Tooltip>Multiplies farming XP alongside the global and above-100 rates. Decimal examples include 0.01 and 1.5.</Skills_x0020_Unbound.FarmingMultiplier.Tooltip>
+  <Skills_x0020_Unbound.FarmingMultiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.FarmingMultiplier.DisplayCategory>
+  <Skills_x0020_Unbound.HospitalityMultiplier.DisplayName>12 · Hospitality XP multiplier (Home &amp; Harbor)</Skills_x0020_Unbound.HospitalityMultiplier.DisplayName>
+  <Skills_x0020_Unbound.HospitalityMultiplier.Tooltip>Multiplies hospitality XP alongside the global and above-100 rates. Decimal examples include 0.01 and 1.5.</Skills_x0020_Unbound.HospitalityMultiplier.Tooltip>
+  <Skills_x0020_Unbound.HospitalityMultiplier.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.HospitalityMultiplier.DisplayCategory>
+  <Skills_x0020_Unbound.DiagnosticLogging.DisplayName>13 · Diagnostic logging</Skills_x0020_Unbound.DiagnosticLogging.DisplayName>
+  <Skills_x0020_Unbound.DiagnosticLogging.Tooltip>Applies locally immediately. Records sampled gains and events in two rotating 256 KiB files under Data/Mods/SkillsUnbound/Logs.</Skills_x0020_Unbound.DiagnosticLogging.Tooltip>
+  <Skills_x0020_Unbound.DiagnosticLogging.DisplayCategory>Skills Unbound · apply and restart for gameplay changes</Skills_x0020_Unbound.DiagnosticLogging.DisplayCategory>
+  <Skills_x0020_Unbound.OutpostStockLimit.DisplayName>14 · Outpost stock limit per resource group</Skills_x0020_Unbound.OutpostStockLimit.DisplayName>
+  <Skills_x0020_Unbound.OutpostStockLimit.Tooltip>Maximum physical items per supply group in player-owned outposts (1 to 10000). Smaller workstation limits still apply. Surplus stock stays in reserve. Both mods use the lower setting. Restart after applying.</Skills_x0020_Unbound.OutpostStockLimit.Tooltip>
+  <Skills_x0020_Unbound.OutpostStockLimit.DisplayCategory>Skills Unbound · Home &amp; Harbor</Skills_x0020_Unbound.OutpostStockLimit.DisplayCategory>
+</infotexts>
